@@ -343,6 +343,8 @@ github.com/wasilak/loggergo v1.8.2 h1:KqS+7NNp1UHFBqluf+nXRrHM0TEA5EHoyh0oDcWrXw
 github.com/wasilak/loggergo v1.8.2/go.mod h1:BB31scghf5P+rvfBYM9yveT1HpJ7bH+5/aqfWNCKsvg=
 github.com/wasilak/loggergo v1.11.0 h1:r01fUgalMUQJakMb+YhCczWjp9UEGEEzu3MObk1PXDw=
 github.com/wasilak/loggergo v1.11.0/go.mod h1:GDpTUTpDMnFUj7eEwJfprpqtCrOp7X1obdA5/8vPegw=
+github.com/wasilak/loggergo v1.12.0 h1:GhwhnFpppbaVUmcHRA81aCWzgZJdFGG9Q15KkGuFygc=
+github.com/wasilak/loggergo v1.12.0/go.mod h1:GDpTUTpDMnFUj7eEwJfprpqtCrOp7X1obdA5/8vPegw=
 github.com/wasilak/otelgo v1.3.0 h1:iUAP/m/U91x6Z5W5iHjFt0QuC5Viv4nOeW1L83CkVBU=
 github.com/wasilak/otelgo v1.3.0/go.mod h1:C07kM4sboOSCRzx+gWf8neuTO8tNoIlBwMUAcbPUWgo=
 github.com/wasilak/otelgo v1.7.0 h1:4TfIYtVL5nhkFY4Js17QaksipcjP9by0aQZinnAiLlA=
