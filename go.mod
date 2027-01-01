@@ -17,7 +17,7 @@ require (
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/wasilak/cachego v0.0.11
 	github.com/wasilak/loggergo v1.12.0
-	github.com/wasilak/otelgo v1.7.0
+	github.com/wasilak/otelgo v1.8.0
 	go.opentelemetry.io/contrib/instrumentation/github.com/labstack/echo/otelecho v0.71.0
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
